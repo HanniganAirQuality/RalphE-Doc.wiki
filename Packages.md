@@ -70,11 +70,11 @@ This component also handles map storage, instead of throwing away map data after
     14. Remove cells that don't have actual measurements
     15. Set traversability to be the max traversability within a radius.
 
-## Zigmaps
+### Zigmaps
 
 Due to the complexity of the filter, calculating the traversability purely in grid maps was causing performance issues. To combat this issue, I wrote the [zigmaps](https://github.com/deweykai/zigmaps) package. Inside the traverse layer component, we copy the data coming from the pointcloud to grid map component into a zigmaps layer. Zigmaps calculates the traversability. Finally, the the results are copied back into grid maps for further processing.
 
-# Webots dev
+## Webots dev
 [source](https://github.com/team19-haql/haql-rover/tree/main/webots_dev)
 
 This is the package for the simulation resources. It contains models, textures, world data, and launch scripts to run the simulation.  
