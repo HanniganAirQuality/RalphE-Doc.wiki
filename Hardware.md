@@ -33,6 +33,14 @@ If you are accessing the Jetson the password is ralphe25.
 
 The Jetson has variable power draw configurations, and is set to 15W. This limit does not include additional power draw for the peripherals.
 
+TODO: Describe connection
+
+TODO: Describe Configuration
+
+Ideally, interacting with the rover should be as simple of modifying a configuration file. Actual operation of the rover will just read the config and act appropriately.
+
+TODO: Describe isaac sim details [link](https://team19-haql.github.io/haql-rover/software/ros.html)
+
 ## 40 Pin Header
 | PIN # | PIN Name | Function |
 |-----------|-----------|-----------|
