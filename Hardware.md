@@ -41,10 +41,10 @@ The Jetson has variable power draw configurations, and is set to 15W. This limit
 | 8 | UART1_TXD | GPS TX |  
 | 10 | UART1_RXD | GPS RX |
 | 11 | UART1_RTS | Status LED |
-| 19 | SPIO_MOSI | IMU MOSI |
-| 21 | SPIO_MISO | IMU MISO |
-| 23 | SPIO_SCK | IMU |
-| 24 | SPIO_CSO | IMU |
+| 19 | SPI0_MOSI | IMU MOSI |
+| 21 | SPI0_MISO | IMU MISO |
+| 23 | SPI0_SCK | IMU |
+| 24 | SPI0_CSO | IMU |
 | 29 | GPIO01 | **Sensor Reset?** |
 | 33 | GPIO13 | Shutdown Button |
 
