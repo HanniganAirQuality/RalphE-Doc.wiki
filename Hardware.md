@@ -18,4 +18,19 @@ The Rover has  GT-U7 gps module installed in the electronics box.It is connected
 The [nmea_navsat_driver](https://github.com/ros-drivers/nmea_navsat_driver/tree/ros2) is used to connect the GPS to the ros2 system.
 
 ## Depth Camera
-The zed2i camera from stereo labs is used to get depth information from in front of the rover. It outputs 3D environmental data which the navigation system uses it to detect obstacles and as an input to determine the best pathway through terrain. The camera also has the capability for Visual Intertial Odometry (VIO), to aid in localization.
+The [Zed2i](https://www.stereolabs.com/store/products/zed-2i) camera from stereo labs is used to get depth information from in front of the rover. It outputs 3D environmental data which the navigation system uses it to detect obstacles and as an input to determine the best pathway through terrain. The camera also has the capability for Visual Intertial Odometry (VIO), to aid in localization.
+Stereolabs provides an [SDK](https://www.stereolabs.com/docs/get-started-with-zed) for the zed2i which handles most of the interactions and complex algorithms with the camera like depth estimation and [VIO](https://team19-haql.github.io/haql-rover/hardware/depth_camera.html#vio)
+
+# Jetson
+The Jetson Orin Nano is the main controller. It orchestrates the functionailty of the rest of the electronics.
+The main reason for choosing the [Jetson Orin Nano](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/) was compatibility with with the Zed2i camera. The camera requires an Nvidia GPU with suitable processing power, which the original Jetson Nano could not provide.
+
+To access the Jetson Orin Nano you can either connect the necessary peripherals (Monitor, Keyboard, Mouse), or you can SSH in using tailscale and connect the Jetson to the internet using the ethernet port.
+
+## Usage
+To Power on the Rover / Jetson you need to close the breaker on top of the Rover by pressing in the yellow lever and then press "ON" on the remote relay. You should hear a click.
+If you are accessing the Jetson the password is ralphe25.
+
+The Jetson has variable power draw configurations, and is set to 15W. This limit does not include additional power draw for the peripherals.
+
+## 40 Pin Header
