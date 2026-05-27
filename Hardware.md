@@ -34,7 +34,7 @@ If you are accessing the Jetson the password is ralphe25.
 The Jetson has variable power draw configurations, and is set to 15W. This limit does not include additional power draw for the peripherals.
 
 ## 40 Pin Header
-| PIN # | PIN Description | Function |
+| PIN # | PIN Name | Function |
 |-----------|-----------|-----------|
 | 3 | I2C1_SDA | I2C Bus Serial Data Line |
 | 5 | I2C1_SCL | I2C Bus Serial Clock Line |
@@ -45,8 +45,9 @@ The Jetson has variable power draw configurations, and is set to 15W. This limit
 | 21 | SPI0_MISO | SPI Master-In Slave-Out Data from IMU |
 | 23 | SPI0_SCK | SPI Serial Clock for IMU Communication |
 | 24 | SPI0_CS0 | SPI Chip Select #0 Line for IMU |
-| 29 | GPIO01 | GPIO for Sensor Reset Control |
+| 32 | GPIO07 | GPIO for Board Current Sensor |
 | 33 | GPIO13 | GPIO Input for System Shutdown Button |
+| 36 | UART1_CTS | GPIO for Motor Current Sensor |
 
 Here is the full pinout:  
 <img width="382" height="488.5" alt="image" src="https://github.com/user-attachments/assets/107b60b7-635c-4030-b25b-3c3acc10b755" />  
