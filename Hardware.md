@@ -47,6 +47,6 @@ The Jetson has variable power draw configurations, and is set to 15W. This limit
 | 33 | GPIO13 | Shutdown Button |
 
 Here is the full pinout:
-<img width="764" height="977" alt="image" src="https://github.com/user-attachments/assets/107b60b7-635c-4030-b25b-3c3acc10b755" />
+<img width="382" height="488.5" alt="image" src="https://github.com/user-attachments/assets/107b60b7-635c-4030-b25b-3c3acc10b755" />
 
 
