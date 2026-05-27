@@ -34,7 +34,15 @@ If you are accessing the Jetson the password is ralphe25.
 The Jetson has variable power draw configurations, and is set to 15W. This limit does not include additional power draw for the peripherals.
 
 ## 40 Pin Header
+
 | PIN # | PIN Description | Function |  
 | ----------- | ----------- | ----------- |
+| 3 | I2C1_SDA | I2C Bus SDA |
+| 5 | I2C1_SCL | I2C Bus SCL |
 | 8 | UART1 TX | GPS TX |  
 | 9 | UART1 RX | GPS RX|
+
+Here is the full pinout:
+<img width="764" height="977" alt="image" src="https://github.com/user-attachments/assets/107b60b7-635c-4030-b25b-3c3acc10b755" />
+
+
