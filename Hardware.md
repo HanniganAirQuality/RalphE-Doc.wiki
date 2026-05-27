@@ -42,10 +42,13 @@ Ideally, interacting with the rover should be as simple of modifying a configura
 TODO: Describe isaac sim details [link](https://team19-haql.github.io/haql-rover/software/ros.html)
 
 ## 40 Pin Header
+The 40 Pin header on the Jetson Carrier Board is connected to the power distribution board and then split from there.  
+
 | PIN # | PIN Name | Function |
 |-----------|-----------|-----------|
 | 3 | I2C1_SDA | I2C Bus Serial Data Line |
 | 5 | I2C1_SCL | I2C Bus Serial Clock Line |
+| 7 | GPIO09 | GPIO for Electronics Box Fans |
 | 8 | UART1_TXD | UART Transmit Line to GPS Module |
 | 10 | UART1_RXD | UART Receive Line from GPS Module |
 | 11 | UART1_RTS | GPIO Output for System Status LED |
