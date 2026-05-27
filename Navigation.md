@@ -1,6 +1,6 @@
 Below is a diagram describing the general design of the navigation system.
 
-<img width="2368" height="800" alt="image" src="https://github.com/user-attachments/assets/ec4c283e-a4c8-45a5-830d-ba812bf3570c" />
+<img width="1184" height="400" alt="image" src="https://github.com/user-attachments/assets/ec4c283e-a4c8-45a5-830d-ba812bf3570c" />
 
 [Point cloud data](https://team19-haql.github.io/haql-rover/navigation.html#point-cloud-data)
 
