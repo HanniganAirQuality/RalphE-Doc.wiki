@@ -39,8 +39,12 @@ The Jetson has variable power draw configurations, and is set to 15W. This limit
 | ----------- | ----------- | ----------- |
 | 3 | I2C1_SDA | I2C Bus SDA |
 | 5 | I2C1_SCL | I2C Bus SCL |
-| 8 | UART1 TX | GPS TX |  
-| 9 | UART1 RX | GPS RX|
+| 8 | UART1_TXD | GPS TX |  
+| 10 | UART1_RXD | GPS RX |
+| 11 | UART1_RTS | Status LED |
+| 24 | SPIO_CSO | IMU |
+| 29 | GPIO01 | **Sensor Reset?** |
+| 33 | GPIO13 | Shutdown Button |
 
 Here is the full pinout:
 <img width="764" height="977" alt="image" src="https://github.com/user-attachments/assets/107b60b7-635c-4030-b25b-3c3acc10b755" />
