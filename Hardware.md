@@ -49,8 +49,8 @@ The Jetson has variable power draw configurations, and is set to 15W. This limit
 | 33 | GPIO13 | GPIO Input for System Shutdown Button |
 | 36 | UART1_CTS | GPIO for Motor Current Sensor |
 
-Here is the full pinout:  
+Full pinout:  
 <img width="382" height="488.5" alt="image" src="https://github.com/user-attachments/assets/107b60b7-635c-4030-b25b-3c3acc10b755" />  
-Here is a link to the [Jetson carrier board data sheet](https://developer.download.nvidia.com/assets/embedded/secure/jetson/orin_nano/docs/Jetson-Orin-Nano-DevKit-Carrier-Board-Specification_SP-11324-001_v1.3.pdf?__token__=exp=1779905127~hmac=2eb04dad6f11e568b3a35c4612effa4656a772a1253466d0767f6b3e7994f03a)
+Link to the [Jetson carrier board data sheet](https://developer.download.nvidia.com/assets/embedded/secure/jetson/orin_nano/docs/Jetson-Orin-Nano-DevKit-Carrier-Board-Specification_SP-11324-001_v1.3.pdf?__token__=exp=1779905127~hmac=2eb04dad6f11e568b3a35c4612effa4656a772a1253466d0767f6b3e7994f03a)
 
 
