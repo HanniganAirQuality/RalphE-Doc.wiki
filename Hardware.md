@@ -34,19 +34,19 @@ If you are accessing the Jetson the password is ralphe25.
 The Jetson has variable power draw configurations, and is set to 15W. This limit does not include additional power draw for the peripherals.
 
 ## 40 Pin Header
-| PIN # | PIN Description | Function |  
-| ----------- | ----------- | ----------- |
-| 3 | I2C1_SDA | I2C Bus SDA |
-| 5 | I2C1_SCL | I2C Bus SCL |
-| 8 | UART1_TXD | GPS TX |  
-| 10 | UART1_RXD | GPS RX |
-| 11 | UART1_RTS | Status LED |
-| 19 | SPI0_MOSI | IMU MOSI |
-| 21 | SPI0_MISO | IMU MISO |
-| 23 | SPI0_SCK | IMU |
-| 24 | SPI0_CSO | IMU |
-| 29 | GPIO01 | **Sensor Reset?** |
-| 33 | GPIO13 | Shutdown Button |
+| PIN # | PIN Description | Function |
+|-----------|-----------|-----------|
+| 3 | I2C1_SDA | I2C Bus Serial Data Line |
+| 5 | I2C1_SCL | I2C Bus Serial Clock Line |
+| 8 | UART1_TXD | UART Transmit Line to GPS Module |
+| 10 | UART1_RXD | UART Receive Line from GPS Module |
+| 11 | UART1_RTS | GPIO Output for System Status LED |
+| 19 | SPI0_MOSI | SPI Master-Out Slave-In Data to IMU |
+| 21 | SPI0_MISO | SPI Master-In Slave-Out Data from IMU |
+| 23 | SPI0_SCK | SPI Serial Clock for IMU Communication |
+| 24 | SPI0_CS0 | SPI Chip Select #0 Line for IMU |
+| 29 | GPIO01 | GPIO for Sensor Reset Control |
+| 33 | GPIO13 | GPIO Input for System Shutdown Button |
 
 Here is the full pinout:  
 <img width="382" height="488.5" alt="image" src="https://github.com/user-attachments/assets/107b60b7-635c-4030-b25b-3c3acc10b755" />  
