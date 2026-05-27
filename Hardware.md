@@ -35,5 +35,6 @@ The Jetson has variable power draw configurations, and is set to 15W. This limit
 
 ## 40 Pin Header
 | PIN # | PIN Description | Function |  
+| ----------- | ----------- | ----------- |
 | 8 | UART1 TX | GPS TX |  
 | 9 | UART1 RX | GPS RX|
