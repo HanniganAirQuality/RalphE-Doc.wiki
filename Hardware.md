@@ -46,8 +46,8 @@ The 40 Pin header on the Jetson Carrier Board is connected to the power distribu
 
 | PIN # | PIN Name | Function |
 |-----------|-----------|-----------|
-| 3 | I2C1_SDA | I2C Bus Serial Data Line |
-| 5 | I2C1_SCL | I2C Bus Serial Clock Line |
+| 3 | I2C1_SDA | I2C Bus Serial Data Line for Internal Temperature |
+| 5 | I2C1_SCL | I2C Bus Serial Clock Line for Internal Temperature |
 | 7 | GPIO09 | GPIO for Electronics Box Fans |
 | 8 | UART1_TXD | UART Transmit Line to GPS Module |
 | 10 | UART1_RXD | UART Receive Line from GPS Module |
